@@ -42,7 +42,7 @@ sudo systemctl enable named
 * Test local resolution:
   ```bash
   dig @127.0.0.1 ns1.innovate.lab +short
-  dig @10.<YourID>.0.250 www.innovate.lab +short
-  dig @10.<YourID>.0.250 -x 10.<YourID>.0.250 +short
+  dig @10.106.0.250 www.innovate.lab +short
+  dig @10.106.0.250 -x 10.106.0.250 +short
   ```
 * Check query logs: `sudo journalctl -u named -n 50 --no-pager`
