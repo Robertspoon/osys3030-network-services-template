@@ -1,0 +1,8 @@
+
+Layer 2: Logical Storage Architecture (LVM)                            │
+│   • Physical Volume (PV): pvcreate /dev/sdb                            │
+│   • Volume Group (VG):    vgcreate vg_storage /dev/sdb (10 GB Pool)    │
+│   • Logical Volumes (LV): lv_public (3 GB) and lv_engineering (4 GB)   │
+│   • Reserve Capacity:     3 GB unallocated pool for future growth      │
+│   • Filesystems:          ext4 formatted with mkfs.ext4                │
+│   • Mount Points:         /srv/storage/public and /srv/storage/eng...  │
